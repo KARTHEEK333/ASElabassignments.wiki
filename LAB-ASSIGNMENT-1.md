@@ -25,14 +25,14 @@
 
 ### Login and Registration page
 
-Brief steps and code snippets for creating login and registration in html are shown below
 
+Login page contains username and password input types which are validated from Local Storage by using LocalStorage.getItem(), If the user is not registered then we are providing Registration page where the entered data is stored in Local Storage using LocalStorage.setItem() .
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/login.PNG)
 
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/register.PNG)
 
 ### Home Page
-
+After Successful Login we are redirected to Home Page. 
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/Home.PNG)
 
 ### About Us:
@@ -48,7 +48,7 @@ code about the contact page
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/contact%20us.PNG)
 
 ### Knowledge API:
-
+This is called from Home Html where we are calling Knowledge Search API and Watson Services. From Knowledge Search API it gives the brief description about the entered personality or place etc. And the Watson api converts the entered search item in text to speech.
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/knowledge.PNG)
 
 ### Style Sheet:
