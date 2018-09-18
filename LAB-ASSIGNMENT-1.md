@@ -33,11 +33,9 @@ Brief steps and code snippets for creating login and registration in html are sh
 
 ### Home Page
 
-
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/Home.PNG)
 
 ### About Us:
-
 
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/about%20us.PNG)
 
@@ -80,7 +78,7 @@ Brief steps and code snippets for creating login and registration in html are sh
 
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/knowledge%20output2.PNG)
 
-### JsLint:![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/Increment%203.PNG)
+### JsLint:
 
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/jslint.PNG)
 
@@ -100,7 +98,7 @@ Brief steps and code snippets for creating login and registration in html are sh
 
 **Issues:**
 
-https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/Issues.PNG
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/Issues.PNG)
 
 ### Class Diagram:
 
