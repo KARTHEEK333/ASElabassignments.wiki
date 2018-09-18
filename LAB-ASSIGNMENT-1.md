@@ -28,3 +28,53 @@
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/login.PNG)
 
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/register.PNG)
+
+Home Page
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/Home.PNG)
+
+About Us:
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/about%20us.PNG)
+
+Contact Us:
+
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/contact%20us.PNG)
+
+Knowledge API:
+
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/knowledge.PNG)
+
+Style Sheet:
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/stylesheet.PNG)
+
+OUTPUT:
+Login Page:
+
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/loginpageoutput.PNG)
+
+Login Validation:
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/wrong%20credentials_login.PNG)
+
+Oauth Login -Google
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/signin%20with%20OAuth.PNG)
+
+Registration Form:
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/registration%20output1.PNG)
+
+Home Page -Knowledge Search API:
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/KnowledgeSearchapi%20output.PNG)
+
+Output:
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/knowledge%20output2.PNG)
+
+
+
+
+
+
+
+
+
+
+
+
+
