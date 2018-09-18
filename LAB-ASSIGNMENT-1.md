@@ -65,22 +65,41 @@ this code deals with the styling of the application that we developed
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/loginpageoutput.PNG)
 
 ### Login Validation:
+ 
+when the user has entered the wrong credentials the loacal host pops out a message saying that its not correct\
 
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/wrong%20credentials_login.PNG)
 
 ### Oauth Login -Google
 
+If the user decides to login using google,it will be redirected to the google sign in page
+
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/signin%20with%20OAuth.PNG)
 
 ### Registration Form:
+
+User can register using a valid email and password
 
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/registration%20output1.PNG)
 
 ### Home Page -Knowledge Search API:
 
+Here the user can type any known celebrity or a place etc and clicks on get details, the watson text to speech converts the given text to speech and the knowledge api we used will get the details of the particular text
+
+
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/KnowledgeSearchapi%20output.PNG)
 
+### About us page
+
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/aboutusOP.PNG)
+
+### Contact us
+
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/contactinfoOP.PNG)
+
 ### Output:
+
+here we also have a signout button where the user will be redirected to the loginpage
 
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/knowledge%20output2.PNG)
 
