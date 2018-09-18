@@ -25,6 +25,8 @@
 
 ### Login and Registration page
 
+Brief steps and code snippets for creating login and registration in html are shown below
+
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/login.PNG)
 
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/register.PNG)
