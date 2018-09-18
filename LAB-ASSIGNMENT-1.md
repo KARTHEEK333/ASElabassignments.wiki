@@ -37,9 +37,13 @@ Brief steps and code snippets for creating login and registration in html are sh
 
 ### About Us:
 
+code about the about page
+
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/about%20us.PNG)
 
 ### Contact Us:
+ 
+code about the contact page
 
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/contact%20us.PNG)
 
@@ -48,6 +52,8 @@ Brief steps and code snippets for creating login and registration in html are sh
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/knowledge.PNG)
 
 ### Style Sheet:
+
+this code deals with the styling of the application that we developed
 
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/stylesheet.PNG)
 
@@ -103,3 +109,37 @@ Brief steps and code snippets for creating login and registration in html are sh
 ### Class Diagram:
 
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/School%20Library%20system.png)
+
+**youtube link**
+
+ ->https://youtu.be/iC0NBwej420
+
+**References**
+
+->https://developers.google.com
+
+->https://www.ibm.com/watson/services/text-to-speech
+
+
+**Contribution By**
+
+Sireesha Keesara, Class Id = 27
+
+Created OAuth using Google
+Created login and registration using Local Storage
+Integrated the over all application
+Knowledge search API
+GUI design
+JS lint
+mashup application
+
+Kartheek Katta, Class Id = 25
+
+Created About and Contact pages of the application
+GUI design
+Wiki page creation and documentation
+Created Zen hub board,issues,milestones
+WatsonText to speech API
+Creatly diagram
+
+
