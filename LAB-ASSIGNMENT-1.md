@@ -1,12 +1,12 @@
 
-Member 1 Name: Kartheek Katta
-Class id: 25
-Member 2 Name: Sireesha Keesara
-Class id: 27
-Wiki link: 
-ICP team ID: 7-2
+### Member 1 Name: Kartheek Katta
+### Class id: 25
+### Member 2 Name: Sireesha Keesara
+### Class id: 27
+### Wiki link: 
+### ICP team ID: 7-2
 
-SUMMARY OF THIS ASSIGNMENT:
+### SUMMARY OF THIS ASSIGNMENT:
 1.To create a mashup web application that uses bootstrap framework
 
 2.The application should have a register and login page
