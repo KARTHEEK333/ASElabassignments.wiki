@@ -29,42 +29,62 @@
 
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/register.PNG)
 
-Home Page
+### Home Page
+
+
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/Home.PNG)
 
-About Us:
+### About Us:
+
+
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/about%20us.PNG)
 
-Contact Us:
+### Contact Us:
 
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/contact%20us.PNG)
 
-Knowledge API:
+### Knowledge API:
 
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/knowledge.PNG)
 
-Style Sheet:
+### Style Sheet:
+
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/stylesheet.PNG)
 
-OUTPUT:
-Login Page:
+## OUTPUT:
+
+
+### Login Page:
 
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/loginpageoutput.PNG)
 
-Login Validation:
+### Login Validation:
+
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/wrong%20credentials_login.PNG)
 
-Oauth Login -Google
+### Oauth Login -Google
+
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/signin%20with%20OAuth.PNG)
 
-Registration Form:
+### Registration Form:
+
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/registration%20output1.PNG)
 
-Home Page -Knowledge Search API:
+### Home Page -Knowledge Search API:
+
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/KnowledgeSearchapi%20output.PNG)
 
-Output:
+### Output:
+
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/knowledge%20output2.PNG)
+
+### JsLint:
+
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/jslint.PNG)
+
+### Class Diagram:
+
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/School%20Library%20system.png)
 
 
 
