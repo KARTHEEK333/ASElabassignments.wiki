@@ -21,4 +21,10 @@
 
 7.and finally checking the quality of the javascript that we had written, with the help of the js lint
 
+### Code Snippets
 
+### Login and Registration page
+
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/login.PNG)
+
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab1/documentation/register.PNG)
