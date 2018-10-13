@@ -21,5 +21,22 @@ Upon clicking Analyze text it will analyze the attitude of the writer is positiv
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%202/documentationAndroid/lab2/home%20java.PNG)
 
 ### **Output**
+**Login Page Output**
+
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%202/documentationAndroid/lab2/Screenshot_2018-10-12-22-54-32-076_com.example.sireesha.labassignment2.png)
+
+**Home Page Output**
+Dispalys the home page with the logged user name.
+
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%202/documentationAndroid/lab2/Screenshot_2018-10-12-22-55-44-609_com.example.sireesha.labassignment2.png)
+
+Speech to text Output.
+
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%202/documentationAndroid/lab2/Screenshot_2018-10-12-22-56-01-821_com.example.sireesha.labassignment2.png)
+
+Sentiment Analysis of the entered text.
+
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%202/documentationAndroid/lab2/Screenshot_2018-10-12-22-56-09-360_com.example.sireesha.labassignment2.png)
+
 
 
