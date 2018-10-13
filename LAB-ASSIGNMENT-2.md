@@ -1,5 +1,25 @@
 ## **Team Id: 7-2**
+**Student_name1 : SIREESHA KEESARA**
+
+**ClassId : 27**
+
+**Student_name2 : KARTHEEK KATTA**
+
+**ClassId : 25**
+
 **Video Link: https://youtu.be/J051bWg8XyQ**
+
+## AIM
+
+### PART1
+
+->To create an android application with sign up and login activitie and using  Firebase for the Real Time storage.
+
+->To have a home activity which should consists of any machine learning APIs.
+
+->To use any of the smart phone hardware features like Sensors/Camera/Media/Connectivity/Maps etc.
+
+
 ## **PART 1** 
 
 ###**Login Page** 
@@ -39,6 +59,15 @@ Speech to text Output.
 Sentiment Analysis of the entered text.
 
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%202/documentationAndroid/lab2/Screenshot_2018-10-12-22-56-09-360_com.example.sireesha.labassignment2.png)
+
+### PART2
+
+->To create an Ionic application with a main page which should be a mashup of at least two web services.
+
+->To write at least 3-unit test cases related to the application and to use atleast one  cordova plugin.
+
+
+
 
 
 
