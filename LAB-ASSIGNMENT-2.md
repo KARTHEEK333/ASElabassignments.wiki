@@ -66,8 +66,46 @@ Sentiment Analysis of the entered text.
 
 ->To write at least 3-unit test cases related to the application and to use atleast one  cordova plugin.
 
+### Objective
+
+->To build a hybrid app with OCR(Optical Character Recognition) where the user can upload or take a picture with the camera which contains some text in the image, it is converted to text form.Tesseract OCR is trained to recognize common english text.
+
+### Code Snippets
+
+->We define the buttons in the home.html 
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%202/documentationIonic/home1.PNG)
+
+->We use the Controller for toast,loading and action sheet that are predefined in Ionic framework
+->Camera is used to capture the image and the text is processed from it by the tesseract.js. We can pick images and crop them from library also.
+
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%202/documentationIonic/home.ts1.PNG)
 
 
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%202/documentationIonic/home.ts2.PNG)
+
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%202/documentationIonic/home.ts3.PNG)
+
+
+### EmulatorOutput
+
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%202/documentationIonic/emulatorOutput4.JPG)
+
+
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%202/documentationIonic/emulatorOutput3.JPG)
+
+
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%202/documentationIonic/emulatorOutput2.JPG)
+
+
+### Karma and Jasmine unit test cases and outputs
+
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%202/documentationIonic/karmaTestcase1.PNG)
+
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%202/documentationIonic/karmaTestcase2.PNG)
+
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%202/documentationIonic/output1.png)
+
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%202/documentationIonic/tescasesOutput2.png)
 
 
 
