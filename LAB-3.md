@@ -23,6 +23,13 @@
 
 [Video Link](https://www.youtube.com/channel/UCJ-xuY46OPKmiAeTbqkS3ig?view_as=subscriber)
 
+### Contribution
+
+kartheek katta : login and register pages and storing it on momgodb
+
+Sireesha Keesara : homepage CRUD operations and deployment in heroku
+
+
 ### CodeSnippets 
 
 We have implemented a login and register pages which upon redirect to the homepage where in the homepage we have used edamam recipe api and also the we have added the navbar to update and logout from your profile
