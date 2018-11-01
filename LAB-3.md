@@ -17,6 +17,12 @@
 
 ->To deploy the projec on available public cloud platforms like Heroku
 
+### Links
+
+[HerokuApp Link](https://protected-woodland-96818.herokuapp.com/login.html)
+
+[Video Link](https://www.youtube.com/channel/UCJ-xuY46OPKmiAeTbqkS3ig?view_as=subscriber)
+
 ### CodeSnippets 
 
 We have implemented a login and register pages which upon redirect to the homepage where in the homepage we have used edamam recipe api and also the we have added the navbar to update and logout from your profile
