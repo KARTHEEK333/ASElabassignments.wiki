@@ -59,9 +59,11 @@ creating application in heroku and pushing it to git
 
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%203/documentation/heroku1.png)
 
-### Output in heroku app
+### Output in local host
 
-![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%203/documentation/heroku2.png)
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%203/documentation/localweb1.png)
+
+![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%203/documentation/localweb2.png)
 
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%203/documentation/heroku3.png)
 
@@ -72,8 +74,6 @@ creating application in heroku and pushing it to git
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%203/documentation/heroku6.png)
 
 ![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%203/documentation/heroku7.png)
-
-![](https://github.com/KARTHEEK333/ASElabassignments/blob/master/lab%203/documentation/heroku8.png)
 
 ### Data storage in Mongodb
 
